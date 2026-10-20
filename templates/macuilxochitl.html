@@ -79,9 +79,24 @@
 		<div class="container">
 			<h1>San Mateo Macuilxóchitl, Oaxaca</h1>
 			<p>Conoce un poco más sobre la historia, el paisaje, las zonas arqueológicas y la cultura de este hermoso pueblo a través de nuestra galería fotográfica.</p>
-			<p>ubicado al 21 kms al este de la capital oaxaqueña.</p>
-			<div class="gallery">
-				<!-- 1. Cultura y Tradición -->
+
+
+			<div style="text-align: center; margin: 25px 0; position: relative; z-index: 10;">
+
+
+				<a href="https://lugares.inah.gob.mx/es/node/4397"
+				   target="_blank"
+				   rel="noopener noreferrer"
+				   style="display: inline-block; cursor: pointer; background-color: #1b2a4a; color: white; border: 2px solid #c5a059; padding: 12px 24px; border-radius: 25px; text-decoration: none; font-weight: bold;">
+					Explorar información de Dainzú
+				</a>
+
+
+				
+			</div>
+
+
+			<!-- 1. Cultura y Tradición -->
 				<div class="gallery-item">
 					<img src="{{ url_for('static', filename='images/canasta_calenda.jpg') }}" alt="Canasta de Calenda">
 						<p>Canasta de Calenda tradicional</p>
@@ -150,9 +165,10 @@
 					<img src="{{ url_for('static', filename='images/cerro_danes.jpg') }}" alt="vista cerro danes">
 						<p>Vista Cerro Danés</p>
 					</div>
+
 				<div class="gallery-item">
-					<img src="{{ url_for('static', filename='images/cerro_dan_zu.jpg') }}" alt="Vista cerro dan zu">
-						<p>Vista Cerro Dan Zu</p>
+					<img src="{{ url_for('static', filename='images/DAINZU.jpg') }}" alt="Vista RUINAS DAINZU">
+						<p>Vista RUINAS DAINZU</p>
 					</div>
 			</div>
 			<a href="{{ url_for('index') }}" class="back-link">← Volver al inicio / Diccionario</a>
